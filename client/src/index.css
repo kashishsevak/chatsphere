@@ -1,0 +1,144 @@
+:root {
+  --lav-50: #F5F1FE;
+  --lav-100: #EBE3FD;
+  --lav-200: #D7C9FB;
+  --lav-300: #BBA4F7;
+  --lav-400: #9F7FF0;
+  --lav-500: #8B62E8;
+  --lav-600: #7748DB;
+  --lav-700: #673AC4;
+  --lav-800: #54309F;
+  --lav-900: #40267A;
+
+  --nav: #efe9fd;
+  --panel: #fcfbff;
+  --canvas: #f4f0fd;
+  --soft: var(--lav-100);
+  --line: #e5ddfa;
+  --ink: #241b45;
+  --muted: #6b628f;
+  --accent: var(--lav-700);
+  --gradient: linear-gradient(135deg, #8b62e8, #673ac4);
+  --shadow: 0 10px 30px rgb(84 48 159 / 0.12);
+}
+
+[data-bs-theme="dark"] {
+  --nav: #1a1536;
+  --panel: #1f1942;
+  --canvas: #171231;
+  --soft: #2f2763;
+  --line: #352d66;
+  --ink: #f1edff;
+  --muted: #aaa1d0;
+  --accent: var(--lav-300);
+  --shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+}
+
+body {
+  margin: 0;
+  font-family: "Inter Variable", system-ui, sans-serif;
+  --bs-body-bg: var(--canvas);
+  --bs-body-color: var(--ink);
+  --bs-primary: #7748db;
+  --bs-primary-rgb: 119, 72, 219;
+  --bs-link-color-rgb: 119, 72, 219;
+  --bs-link-hover-color-rgb: 103, 58, 196;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+[data-bs-theme="dark"] body { --bs-link-color-rgb: 187, 164, 247; --bs-link-hover-color-rgb: 215, 201, 251; }
+
+.text-muted { color: var(--muted) !important; }
+.min-w-0 { min-width: 0; }
+.logo-dots { fill: var(--logo-dots, #fff); }
+
+.form-control {
+  border-color: var(--line);
+  border-radius: 12px;
+  background-color: var(--panel);
+  color: var(--ink);
+}
+
+.form-control:focus {
+  border-color: var(--lav-400);
+  background-color: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 0 0 0.2rem rgb(139 98 232 / 0.2);
+}
+
+.form-control::placeholder { color: var(--muted); }
+
+.btn { border-radius: 10px; font-weight: 600; }
+
+.btn-primary {
+  background-image: var(--gradient);
+  --bs-btn-bg: var(--lav-700);
+  --bs-btn-border-color: var(--lav-700);
+  --bs-btn-hover-bg: var(--lav-800);
+  --bs-btn-hover-border-color: var(--lav-800);
+  --bs-btn-active-bg: var(--lav-900);
+  --bs-btn-active-border-color: var(--lav-900);
+  --bs-btn-disabled-bg: var(--lav-300);
+  --bs-btn-disabled-border-color: var(--lav-300);
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.btn-primary:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 8px 18px rgb(103 58 196 / 0.3); }
+
+.btn-soft {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  color: var(--accent);
+}
+
+.btn-soft:hover { background: var(--lav-100); color: var(--lav-900); }
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  font-size: 1.1rem;
+  transition: background 0.2s;
+}
+
+.icon-btn:hover { background: var(--soft); color: var(--lav-600); }
+
+.page-loader { display: grid; place-items: center; height: 100dvh; }
+
+:focus-visible { outline: 3px solid var(--lav-300); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+.form-check-input:checked { background-color: var(--lav-600); border-color: var(--lav-600); }
+.form-check-input:focus { border-color: var(--lav-400); box-shadow: 0 0 0 0.2rem rgb(139 98 232 / 0.25); }
+.alert-primary { background: var(--soft); border-color: var(--line); color: var(--ink); }
+
+.Toastify__toast { border-radius: 14px; background: var(--panel); color: var(--ink); }
+.Toastify__progress-bar--info, .Toastify__progress-bar--success { background: var(--lav-500); }
+.Toastify__toast--info .Toastify__toast-icon svg { fill: var(--lav-500); }
+
+.EmojiPickerReact {
+  --epr-highlight-color: var(--lav-500);
+  --epr-category-icon-active-color: var(--lav-500);
+  --epr-search-border-color: var(--lav-400);
+}
+
+* { scrollbar-width: thin; scrollbar-color: var(--lav-300) transparent; }
+
+.filter-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.filter-tabs button { padding: 0.3rem 0.9rem; border: 0; border-radius: 999px; background: var(--soft); color: var(--muted); font-size: 0.82rem; font-weight: 700; transition: background 0.2s; }
+.filter-tabs button:hover { color: var(--accent); }
+.filter-tabs button.active { background: var(--gradient); color: #fff; }
+
+.btn-link { color: var(--accent); }
+.btn-link:hover { color: var(--lav-500); }

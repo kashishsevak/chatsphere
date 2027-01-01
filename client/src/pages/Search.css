@@ -1,0 +1,31 @@
+.panel-page {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem clamp(1rem, 4vw, 3rem);
+  background: var(--canvas);
+}
+
+.panel-page > * { max-width: 720px; margin-inline: auto; }
+.page-title { font-size: 1.5rem; font-weight: 800; margin-bottom: 1.25rem; }
+.search-large { padding-block: 0.4rem; min-height: 54px; }
+.search-large .icon-btn { width: 34px; height: 34px; }
+
+.user-card {
+  background: var(--panel);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.user-card:hover { border-color: var(--lav-300); transform: translateY(-2px); box-shadow: var(--shadow); }
+.user-card .btn { border-radius: 999px; padding-inline: 1.25rem; }
+
+.user-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 0 0.75rem; }
+.panel-page > .user-grid, .panel-page > .filter-tabs, .panel-page > .search-box, .panel-page > .page-title { max-width: 900px; width: 100%; }
+.status-online { color: #16a34a; font-weight: 600; }
+[data-bs-theme="dark"] .status-online { color: #4ade80; }
