@@ -60,6 +60,6 @@ ChatSphere/
 https://drive.google.com/file/d/1a6ijmS96rCo3JBaiAUZ5Qj0d_GGYqCIl/view?usp=sharing
 ```
 
-## Project Demo
+## Author
 
 Kashish
